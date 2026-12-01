@@ -84,18 +84,21 @@ function checkAgainstFloorRules(themeName, themePath) {
   
   // Check for generic cliche phrases in usage notes
   const usageSection = sections['Usage Notes'] || [];
-  const usageText = content.toLowerCase();
-  
   const clichePhrases = ['content-first', 'zero decoration', 'storytelling', 'built for'];
-  for (const phrase of clichePhrases) {
-    if (usageText.includes(phrase)) {
-      result.failures.push({
-        rule: 'no-ai-slop',
-        check: 'cliche-phrases',
-        message: FLOOR_RULES['no-ai-slop'].checks.find(c => c.name === 'cliche-phrases').message,
-        line: -1,
-        file: themePath,
-      });
+  const lines = content.split('\n');
+  for (let i = 0; i < lines.length; i++) {
+    const lowerLine = lines[i].toLowerCase();
+    for (const phrase of clichePhrases) {
+      if (lowerLine.includes(phrase)) {
+        result.failures.push({
+          rule: 'no-ai-slop',
+          check: 'cliche-phrases',
+          message: FLOOR_RULES['no-ai-slop'].checks.find(c => c.name === 'cliche-phrases').message,
+          line: i + 1,  // 1-indexed line numbers
+          file: themePath,
+        });
+        break;  // only report first match per phrase
+      }
     }
   }
   

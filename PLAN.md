@@ -38,7 +38,7 @@ Tests: `tests/test_theme.py`
 
 ### sloplint — Sloplint static and render checks
 
-Status: planned
+Status: done
 
 Acceptance:
 - Static checks run against Floor rules

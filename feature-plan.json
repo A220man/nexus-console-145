@@ -45,7 +45,7 @@
     {
       "id": "sloplint",
       "title": "Sloplint static and render checks",
-      "status": "planned",
+      "status": "done",
       "acceptance": [
         "Static checks run against Floor rules",
         "Render checks via Puppeteer",

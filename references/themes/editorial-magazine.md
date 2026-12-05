@@ -3,7 +3,7 @@
 
 ## Genre: Expressive
 
-Asymmetric layouts, dramatic type scale, editorial rhythm. Storytelling through visual hierarchy.
+Asymmetric layouts, dramatic type scale, editorial rhythm. Visual hierarchy emphasis.
 
 ## Design Tokens
 

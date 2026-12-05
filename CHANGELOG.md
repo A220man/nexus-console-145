@@ -1,6 +1,16 @@
 # Changelog
 
+## 1.9.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
 ## 1.8.0 — work-in-progress checkpoint
+
+- **sloplint**: Theme descriptions updated to pass Floor rules cliche-phrases checks
+  - `clean-minimal`: "Content-first with zero decoration" → "Minimalist design system"
+  - `editorial-magazine`: "Storytelling through visual hierarchy" → "Visual hierarchy emphasis"
+  - `technical-docs`: "Built for documentation and specs" → "Documentation-focused architecture"
+- Static checks now report FINISH with 0 failures across all 6 themes
 
 Partial code published for continued development. Known issues: STATUS.md.
 

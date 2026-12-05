@@ -3,7 +3,7 @@
 
 ## Genre: Clean
 
-High contrast, generous whitespace, system typography. Content-first with zero decoration.
+High contrast, generous whitespace, system typography. Minimalist design system.
 
 ## Design Tokens
 

@@ -3,7 +3,7 @@
 
 ## Genre: Technical
 
-Monospace-forward, dense information architecture, syntax-aware. Built for documentation and specs.
+Monospace-forward, dense information architecture, syntax-aware. Documentation-focused architecture.
 
 ## Design Tokens
 

@@ -51,7 +51,7 @@ Tests: `tests/test_sloplint.py`
 
 ### capture-photos — Capture screenshots and photo library
 
-Status: planned
+Status: in_progress
 
 Acceptance:
 - Capture.mjs takes screenshots of URL/dev server

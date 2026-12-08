@@ -19,5 +19,8 @@
   },
   "engines": {
     "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "puppeteer": "^26.0.0"
   }
 }

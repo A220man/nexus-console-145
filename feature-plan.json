@@ -62,7 +62,7 @@
     {
       "id": "capture-photos",
       "title": "Capture screenshots and photo library",
-      "status": "planned",
+      "status": "in_progress",
       "acceptance": [
         "Capture.mjs takes screenshots of URL/dev server",
         "Photo library provides stand-in images by subject",

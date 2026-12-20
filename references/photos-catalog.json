@@ -1,0 +1,24 @@
+{
+  "subjects": {
+    "documentation": {
+      "unsplash": "https://images.unsplash.com/photo-1528743942619-2d43268caf1b?w=400&h=300&fit=crop",
+      "placeholder": "docs-placeholder.svg"
+    },
+    "api": {
+      "unsplash": "https://images.unsplash.com/photo-1558655146-9f40f9e75d82?w=400&h=300&fit=crop",
+      "placeholder": "api-placeholder.svg"
+    },
+    "design": {
+      "unsplash": "https://images.unsplash.com/photo-1558494949-ef010cbdcc3f?w=400&h=300&fit=crop",
+      "placeholder": "design-placeholder.svg"
+    },
+    "development": {
+      "unsplash": "https://images.unsplash.com/photo-1515876046240-2901582e0fbe?w=400&h=300&fit=crop",
+      "placeholder": "dev-placeholder.svg"
+    },
+    "testing": {
+      "unsplash": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
+      "placeholder": "test-placeholder.svg"
+    }
+  }
+}

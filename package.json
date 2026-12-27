@@ -21,6 +21,6 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "puppeteer": "^26.0.0"
+    "puppeteer": "^26.3.0"
   }
 }
